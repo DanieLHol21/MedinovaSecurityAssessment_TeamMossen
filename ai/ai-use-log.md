@@ -1,3 +1,6 @@
 # AI-use log
-| Date | Owner | Tool and purpose | Input scope | Relevant output | Verification | Decision (accept/reject) |
+
+Regler: inga verkliga personuppgifter, inloggningsuppgifter eller skyddsvärd information. AI-output är förslag, inte evidens. Allt verifieras mot caset, systemmodellen, kursmaterialet och officiella källor.
+
+| Datum | Ägare | Verktyg och syfte | Input | Relevant output | Verifiering | Beslut (accept/reject) |
 |---|---|---|---|---|---|---|
