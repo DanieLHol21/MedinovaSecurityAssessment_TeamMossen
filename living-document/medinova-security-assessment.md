@@ -12,6 +12,14 @@ Logg: [Assumptions, Evidence & Unknowns](assumptions-evidence-unknowns.md)
 
 ### Ansvar
 
+**Ansvar mellan MediNova och IT-leverantören (klientintervju 7/12)**
+
+Jag frågade klienten vad IT-leverantören sköter och vad MediNova sköter själva. Jag frågade också vem som har tillgång till systemen och patientinformationen. Klienten kunde inte svara på det, och visste inte heller hur IT-leverantörens åtkomst till MediNova ser ut (E-003).
+
+Det betyder inte att ingen på MediNova vet. Men det kan vara ett tecken på att ansvaret är oklart (A-003). Om ingen vet vem som har tillgång, är det också svårt att veta vem som ska agera om något händer.
+
+Därför kan vi inte rita gränsen mot IT-leverantören säkert i diagrammet än. Frågorna ligger kvar som U-001, U-003 och U-004. Nästa steg är att fråga MediNovas IT-ansvarige och IT-leverantören, och be att få se avtalet.
+
 ### Kritiska konsekvenser
 
 ### Asset inventory
@@ -54,4 +62,3 @@ Riskregistret förs i Excel: [risk-register-v1.xlsx](../risk/risk-register-v1.xl
 ## 11. Förbättringsplan
 
 ## 12. Management summary
-
