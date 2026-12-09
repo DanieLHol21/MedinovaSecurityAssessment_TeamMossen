@@ -5,6 +5,7 @@ Ett enda dokument som byggs på under hela kursen och blir vår Final Submission
 Logg: [Assumptions, Evidence & Unknowns](assumptions-evidence-unknowns.md)
 
 ## 1. Organisationsöversikt
+Ansvarsfördelningen mellan säkerhetsroller vid tre typsituationer (misstänkt inloggning, fråga från tillsynsmyndighet, leverantör utan återställningstester) finns i [Role & Responsibility Matrix](../team/role-matrix.md). MediNovas faktiska rollfördelning är ännu inte känd, se U-003.
 
 ### Verksamhet och tjänster
 
@@ -14,7 +15,7 @@ Logg: [Assumptions, Evidence & Unknowns](assumptions-evidence-unknowns.md)
 
 **Ansvar mellan MediNova och IT-leverantören (klientintervju 7/12)**
 
-Jag frågade klienten vad IT-leverantören sköter och vad MediNova sköter själva. Jag frågade också vem som har tillgång till systemen och patientinformationen. Klienten kunde inte svara på det, och visste inte heller hur IT-leverantörens åtkomst till MediNova ser ut (E-003).
+VI frågade klienten vad IT-leverantören sköter och vad MediNova sköter själva. VI frågade också vem som har tillgång till systemen och patientinformationen. Klienten kunde inte svara på det, och visste inte heller hur IT-leverantörens åtkomst till MediNova ser ut (E-003).
 
 Det betyder inte att ingen på MediNova vet. Men det kan vara ett tecken på att ansvaret är oklart (A-003). Om ingen vet vem som har tillgång, är det också svårt att veta vem som ska agera om något händer.
 
