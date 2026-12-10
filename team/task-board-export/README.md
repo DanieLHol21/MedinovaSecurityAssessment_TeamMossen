@@ -1,6 +1,6 @@
 # Task board – export
 
-Den levande task boarden finns i GitHub Projects: [MediNova – Team Mössen](PROJECT-LINK)
+Task board: [MediNova – Team Mössen i GitHub Projects](PROJECT-LINK) · exporter i `team/task-board-export/`
 
 Här sparas en ögonblicksbild inför varje Boiler Room, så att arbetet är spårbart över tid.
 
