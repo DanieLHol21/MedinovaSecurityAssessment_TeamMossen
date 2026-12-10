@@ -4,7 +4,7 @@ Mall för ett spårbart och evidensbaserat säkerhetsarbete i MediNova-fallet.
 
 | Team | Mössen | Week / sprint | Vecka 1 – Preparation I |
 |---|---|---|---|
-| **Date** | 2026-12-07 | **Case owner** | [namn] |
+| **Date** | 2026-12-07 | **Case owner** | [Philip] |
 | **Review status** | Draft | **Reviewed by** | |
 
 ## Arbetsprincip
