@@ -39,23 +39,22 @@ Teamets gemensamma index. Prioritera poster med hög möjlig påverkan och låg 
 | U-004 | Unknown | Vilken åtkomst har IT-leverantören till MediNova, till exempel fjärråtkomst eller adminbehörighet? | E-003 | A-001, A-003, trust boundaries | – | Gränsen mot IT-leverantören ritas fel i systemdiagrammet. | Rrezart | Fråga IT-leverantören och kolla avtalet. | Open · 2026-12-07 |
 | E-004 | Evidence | Klienten uppger att verksamheten växer, att de hanterar känslig patientdata och att IT-leverantören hävdar att systemen är säkra – ledningen vill veta om skyddet räcker. | Client statement, Workshop 2, 2026-12-09 (lärarens chatt) | A-004, U-005 | Hög | – | Philip | Använd i organisationsöversikten och fråga vad påståendet bygger på (U-005). | Verified · 2026-12-09 |
 | E-005 | Evidence | Personalen har använt publika GenAI-verktyg i cirka tre år utan känd policy eller avtal med leverantörerna. | Client demo + lärarens chatt, Workshop 2, 2026-12-09 | A-005, U-007, U-008 | Medel | – | Philip | Ta reda på vilka verktyg som används och om patientdata matas in (U-007, U-008). | Verified · 2026-12-09 |
-| E-008 | Evidence | MediNova bedriver verksamhet i fyra regioner och har kopplingar mot 1177 och Försäkringskassan. | Client briefing, Workshop 2, 2026-12-09 | U-010 | Hög | – | Philip | Använd i verksamhetsöversikten och kartlägg kopplingarna (U-010). | Verified · 2026-12-09 |
+| E-006 | Evidence | MediNova bedriver verksamhet i fyra regioner och har kopplingar mot 1177 och Försäkringskassan. | Client briefing, Workshop 2, 2026-12-09 | U-010 | Hög | – | Philip | Använd i verksamhetsöversikten och kartlägg kopplingarna (U-010). | Verified · 2026-12-09 |
 | A-004 | Assumption | IT-leverantörens påstående om att systemen är säkra är ännu inte bekräftat eller granskat. | E-004 | U-005, A02 | Låg | Risk att vi överskattar skyddsnivån om vi tar påståendet som fakta. | Philip | Fråga klienten och IT-leverantören vad påståendet bygger på (U-005). | Open · 2026-12-09 |
 | A-005 | Assumption | Personal kan mata in känsliga patientuppgifter i externa GenAI-verktyg. | E-005 | A01, U-008 | Låg | Risk att röjande av patientdata och brott mot PDL missas i analysen. | Philip | Fråga klienten om hur verktygen används i vardagen (U-008). | Open · 2026-12-09 |
 | U-005 | Unknown | Vad bygger IT-leverantören sitt påstående om "säkra system" på? Finns revisioner, tester eller rapporter? | E-004 | A-004, A02 | – | Hela riskbilden kan bli missvisande. | Philip | Fråga klienten och be att få se underlag. | Open · 2026-12-09 |
 | U-006 | Unknown | Har MediNova vårdavtal med en region så att vårdgarantin gäller dem? | Lärarens tips, Workshop 2 | A03 | – | Kan göra att vi bedömer konsekvensen av driftstopp fel. | Philip | Fråga klienten och kontrollera avtalsform. | Open · 2026-12-09 |
 | U-007 | Unknown | Vilka GenAI-verktyg används i verksamheten, av vilka roller och till vad? Finns riktlinjer eller avtal? | E-005 | A01, A02 | – | Vi vet inte hur stort beroendet och riskexponeringen är. | Philip | Fråga klienten om vilka verktyg som används. | Open · 2026-12-09 |
 | U-008 | Unknown | Matas patientuppgifter eller annan skyddsvärd data in i GenAI-verktygen i dag? | E-005 | A-005, A01 | – | Kan innebära röjande av patientuppgifter utanför MediNovas kontroll. | Philip | Fråga klienten om rutiner vid AI-användning. | Open · 2026-12-09 |
-| U-010 | Unknown | Hur ser verksamheten, systemkopplingarna och integrationsansvaret ut mellan de fyra regionerna, 1177 och Försäkringskassan? | E-008 | A01, A03 | – | Vi kan missa externa beroenden och angreppsytor mellan regionerna. | Philip | Fråga klienten och IT-leverantören om kopplingarna. | Open · 2026-12-09 |
+| U-010 | Unknown | Hur ser verksamheten, systemkopplingarna och integrationsansvaret ut mellan de fyra regionerna, 1177 och Försäkringskassan? | E-006 | A01, A03 | – | Vi kan missa externa beroenden och angreppsytor mellan regionerna. | Philip | Fråga klienten och IT-leverantören om kopplingarna. | Open · 2026-12-09 |
+| A-006 | Assumption | Patienten loggar in i patientportalen för att se provsvar, och flödet följer mönstret inloggning → identitetskontroll → hämtning från lagring. | Vanligt mönster för patientportaler; E-002 | Dataflödesdiagram patient-provsvar | Låg | Fel flöde ritas och fel hot analyseras i STRIDE. | Daniel | Fråga klienten (U-009, U-011) | Open · 2026-12-10 |
+| A-007 | Assumption | IT-leverantören driftar patientportalen. | E-001 | Trust boundary i dataflödesdiagrammet, U-004 | Låg | Trust boundary dras fel. | Daniel | Fråga klienten och IT-leverantören (U-001, U-004) | Open · 2026-12-10 |
+| U-009 | Unknown | Hur identifieras patienten i portalen, och sker inloggningen internt eller via extern tjänst? | Dataflödesdiagram patient-provsvar | A-006, A02 | – | Vi vet inte var identiteten kontrolleras eller vilken trust boundary som passeras. | Daniel | Fråga klienten | Open · 2026-12-10 |
+| U-011 | Unknown | Hur säkerställs att en patient bara kan se sina egna provsvar? | Dataflödesdiagram patient-provsvar | A01, A-006 | – | Risk att patienter ser andras uppgifter (röjande). | Daniel | Fråga klienten | Open · 2026-12-10 |
+| E-007 | Evidence | MediNova har uppkopplad diagnostikutrustning. | Kursguide avsnitt 2; Boiler Room 7/12 bild 9 (MediNova i korthet) | A-008 | Hög | – | Daniel | Kartlägg hur utrustningen är uppkopplad | Verified · 2026-12-10 |
+| A-008 | Assumption | Provsvar som patienten ser kommer från MediNovas diagnostikutrustning och lagras tillsammans med patientinformationen. | E-007, A-002 | Dataflödesdiagram patient-provsvar | Låg | Fel källa till provsvar ritas; externa labb eller integrationer missas. | Daniel | Fråga klienten | Open · 2026-12-10 |
 
 
-
-## 2. Evidenslogg
-| Evidence ID | Observation | Källa / plats | Insamlad av / datum | Tillförlitlighet | Relaterade ID | Kommentar |
-|---|---|---|---|---|---|---|
-| E-001 | MediNova har outsourcad IT-drift. | Kursguide avsnitt 2 / MediNova card | [namn] · 2026-12-07 | Hög | A-001, U-001 | Ansvarsfördelningen framgår inte. |
-| E-002 | MediNova har patientportal och elektroniska patientjournaler. | Kursguide avsnitt 2 / MediNova card | [namn] · 2026-12-07 | Hög | A-002, U-002 | Var data lagras och hur systemen hänger ihop framgår inte. |
-| E-003 | Klienten visste inte vem som har tillgång till system och patientinformation, eller hur IT-leverantörens åtkomst ser ut. | Client statement, klientintervju Boiler Room 7/12 | Rrezart · 2026-12-07 | Medel | A-001, A-003, U-001, U-003, U-004 | Att klienten inte visste betyder inte att ingen på MediNova vet. Det kan ändå tyda på oklart ansvar. |
 ## 2. Evidenslogg
 
 | Evidence ID | Observation | Källa / plats | Insamlad av / datum | Tillförlitlighet | Relaterade ID | Kommentar |
@@ -65,7 +64,8 @@ Teamets gemensamma index. Prioritera poster med hög möjlig påverkan och låg 
 | E-003 | Klienten visste inte vem som har tillgång till system och patientinformation, eller hur IT-leverantörens åtkomst ser ut. | Client statement, klientintervju Boiler Room 7/12 | Rrezart · 2026-12-07 | Medel | A-001, A-003, U-001, U-003, U-004 | Att klienten inte visste betyder inte att ingen på MediNova vet. Det kan ändå tyda på oklart ansvar. |
 | E-004 | Klienten uppgav att verksamheten växer, att de hanterar känslig patientinformation och att IT-leverantören säger att systemen är säkra. | Client statement, Workshop 2 (lärarens chatt) 9/12 | Philip · 2026-12-09 | Hög | A-004, U-005 | Påståendet om säkra system kommer från leverantören och är inte verifierat. Ledningen vill veta om skyddet räcker. |
 | E-005 | Personalen har använt publika GenAI-verktyg i cirka tre år utan känd policy eller avtal med leverantörerna. | Client demo + lärarens chatt, Workshop 2 9/12 | Philip · 2026-12-09 | Medel | A-005, U-007, U-008 | Ljudet under demon var otydligt, så uppgiften bygger delvis på lärarens sammanfattning. Utgör ett okontrollerat externt beroende. |
-| E-008 | MediNova bedriver verksamhet i fyra regioner och har kopplingar mot 1177 och Försäkringskassan. | Client briefing, Workshop 2 9/12 | Philip · 2026-12-09 | Hög | U-010 | Exakt uppdelning av kliniker, system och ansvarsgränser mellan regionerna framgår inte ännu. |
+| E-006 | MediNova bedriver verksamhet i fyra regioner och har kopplingar mot 1177 och Försäkringskassan. | Client briefing, Workshop 2 9/12 | Philip · 2026-12-09 | Hög | U-010 | Exakt uppdelning av kliniker, system och ansvarsgränser mellan regionerna framgår inte ännu. |
+| E-007 | MediNova har uppkopplad diagnostikutrustning. | Kursguide avsnitt 2; Boiler Room 7/12 bild 9 | Daniel · 2026-12-10 | Hög | A-008 | Hur den är uppkopplad och vart datan går framgår inte. |
 
 
 
@@ -77,6 +77,9 @@ Teamets gemensamma index. Prioritera poster med hög möjlig påverkan och låg 
 | A-003 | Ansvaret för åtkomst mellan MediNova och IT-leverantören är inte tydligt bestämt. | E-003 | Låg | Ingen vet vem som ska agera vid incident, eller fel person får ansvaret. | Avtal med IT-leverantören och fråga till MediNovas IT-ansvarige. | Rrezart · Open |
 | A-004 | IT-leverantörens påstående om att systemen är säkra är ännu inte bekräftat eller granskat. | E-004 | Låg | Vi riskerar att överskatta skyddsnivån om vi utgår från att systemen är säkra utan underlag. | Klientfråga (U-005) samt granskning av avtal, revisioner och säkerhetsrapporter. | Philip · Open |
 | A-005 | Personal kan mata in känsliga patientuppgifter i externa GenAI-verktyg. | E-005 | Låg | Röjande av patientdata och brott mot PDL missas i riskbedömningen. | Klientfråga (U-008) om hur verktygen används i vardagen. | Philip · Open |
+| A-006 | Patienten loggar in i patientportalen för att se provsvar, via inloggning → identitetskontroll → hämtning från lagring. | E-002, vanligt mönster för patientportaler | Låg | Fel flöde ritas och fel hot analyseras. | Klientfråga (U-009, U-011). | Daniel · Open |
+| A-007 | IT-leverantören driftar patientportalen. | E-001 | Låg | Trust boundary dras fel. | Klientfråga (U-001, U-004). | Daniel · Open |
+| A-008 | Provsvar som patienten ser kommer från MediNovas diagnostikutrustning och lagras tillsammans med patientinformationen. | E-007, A-002 | Låg | Externa labb eller integrationer missas. | Klientfråga. | Daniel · Open |
 
 
 ## 4. Unknowns-logg
@@ -90,7 +93,9 @@ Teamets gemensamma index. Prioritera poster med hög möjlig påverkan och låg 
 | U-006 | Har MediNova vårdavtal med en region så att vårdgarantin gäller dem? | Avgör hur allvarligt ett driftstopp är juridiskt och avtalsmässigt (relevans ≠ tillämplighet). | Medel | MediNova ledning | 2026-12-14 | Öppen |
 | U-007 | Vilka GenAI-verktyg används i verksamheten, av vilka roller och till vad? Finns riktlinjer eller avtal? | Visar omfattningen av ett okontrollerat externt beroende och vilka leverantörer som berörs. | Hög | MediNova ledning / personal | 2026-12-14 | Öppen (E-005) |
 | U-008 | Matas patientuppgifter eller annan skyddsvärd data in i GenAI-verktygen i dag? | Avgör om patientdata redan röjs utanför MediNovas kontroll och om PDL berörs. | Hög | MediNova ledning / personal | 2026-12-14 | Öppen (E-005) |
+| U-009 | Hur identifieras patienten i portalen, och sker inloggningen internt eller via extern tjänst? | Avgör var identiteten kontrolleras och vilken trust boundary som passeras. | Hög | MediNova / IT-leverantör | 2026-12-14 | Öppen
 | U-010 | Hur ser verksamheten, systemkopplingarna och integrationsansvaret ut mellan de fyra regionerna, 1177 och Försäkringskassan? | Avgör gränsdragning, externa beroenden och skyddsbehov i nätverket mellan regionerna. | Medel | MediNova ledning / IT-leverantör | 2026-12-14 | Öppen (E-008) |
+| U-011 | Hur säkerställs att en patient bara kan se sina egna provsvar? | Autentisering ≠ auktorisering; avgör risken för röjande av andras provsvar. | Hög | MediNova / IT-leverantör | 2026-12-14 | Öppen |
 
 
 
