@@ -1,22 +1,27 @@
 # Working agreement
 
-## Kommunikation
-<!-- Vilken kanal använder vi och hur snabbt svarar vi? -->
+## 1. Kommunikation inom gruppen
+- **Kanal:** Slack gruppen All arbetskommunikation sker där
+- **Svarstid:** Så snart som möjligt
+- **Viktiga beslut** skrivs ner i repot inte bara i chatten.
 
-## Möten
-<!-- När ses vi utöver lektionerna? -->
+## 2. Möten
+- **Lektioner:** måndag Boiler Room, onsdag och torsdag workshop.
+- **Eget möte:** bara om det behövs
+- **Avstämning:** varje person svarar på: Vad har jag gjort? Vad gör jag härnäst? Är jag blockerad?
 
-## Blockerare
-<!-- Vad gör man om man kör fast? -->
+## 3. Hur arbetsuppgifter fördelas
+- Vi fördelar uppgifter på mötet efter Boiler Room. Man tar uppgifter själv
+- Vi roterar ansvar så att **alla kan förklara alla delar**. Gruppens arbete ≠ individuell förståelse.
 
-## Konflikter
-<!-- Hur hanterar vi olika åsikter? Dokumentera alternativ och evidens. -->
+## 4. Kommunikation med intressenter
+- **Medinova** möter vi i Boiler Room. Inför varje Boiler Room väljer vi en **talesperson** [roterar varje vecka].
+- Frågor till klienten skrivs först som **Unknowns i A/E/U-loggen**, med ägare. Svaren förs in som nya poster samma dag.
+- **Läraren** kontaktas via [t.ex. Canvas / Zoom-chatt] av den som äger frågan.
+- Vi skiljer på vad klienten *sagt* (evidens) och vad som är *sant* (behöver verifieras)
 
-## Frånvaro
-<!-- Hur meddelar vi frånvaro och vem tar över uppgifter? -->
+## 5. Blockerare (blocker flow)
 
-## Definition of Done
-- Artefakten är granskad av en annan gruppmedlem.
-- Källan är spårbar.
-- Antaganden är markerade.
-- Relaterade dokument är uppdaterade.
+
+## 6. Oenigheter
+
