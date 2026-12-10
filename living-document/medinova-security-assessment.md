@@ -54,6 +54,7 @@ Därför kan vi inte rita gränsen mot IT-leverantören säkert i diagrammet än
 - **Röjande:** patientuppgifter kan spridas, vilket kan bryta mot patientdatalagen, som skapar förlorat förtroende. Det finns också en risk att personalen delar patientuppgifter till externa AI (A-005)
 - **Felaktig information:** fel uppgifter i journalen eller provsvar kan leda till fel vård. AI-genererad text kan också skapa problem om den inte kontrolleras ordentligt
 - **Otillgänglighet:** Om systemet är nere eller inte fungerar kan vård och bokningar stoppas som kan leda till att tidsgränser i vårdgarantin missas (U-006)
+- **Obehörig åtkomst:** klienten har berättat att personer som inte borde ha tillgång har sett patientuppgifter (E-008). Det kan redan vara ett brott mot patientdatalagen och visar att behörigheter och loggkontroll behöver ses över (A-009, U-012).
 
 ### Asset inventory
 | ID | Asset | Varför värdefull? | Ägare / intressent | C / I / A | Konsekvens | Unknowns |
@@ -72,16 +73,42 @@ Därför kan vi inte rita gränsen mot IT-leverantören säkert i diagrammet än
 
 ## 2. Systemöversikt
 
+Vi har valt två flöden som är viktiga för MediNova: DF-1, där en patient läser sitt provsvar, och DF-2, där vårdpersonal läser och skriver i journalen. Hela modellen med tabeller och redigerbar källa finns i [System Context](../diagrams/system-context/system-context-medinova.md). ID:n med * är nya och läggs in i A/E/U-loggen av Philip. Stjärnan tas bort när de finns där.
+
 ### Systemkomponenter
+| Komponent | Typ | Status |
+|---|---|---|
+| Patient, vårdpersonal | Aktörer | E-002 |
+| IT-leverantör | Extern aktör | E-001 |
+| Patientportal | Process / komponent | E-002 |
+| Journalsystem | Process / komponent | E-002 |
+| Patientdata (journaler + provsvar) | Datalager, känslig | A-002. Enligt MediNova card ligger journalerna i molnet, men vilken leverantör och var är okänt (U-002) |
+| Inloggning patient | Extern tjänst | U-009 |
+| Inloggning personal | Process / komponent | A-001 |
+| Diagnostikutrustning | Process / komponent | Se kapitel 1 |
 
 ### Dataflöden
+- **DF-1: Patienten läser sitt provsvar.** Patienten går in i portalen, loggar in (autentisering) och portalen hämtar svaret från journalsystemet. Journalsystemet ska kolla att patienten bara får se sitt eget svar (auktorisering). Vi valde flödet för att provsvar är känslig data (A04) och flödet går från internet hela vägen in till journalen.
+- **DF-2: Vårdpersonal läser och skriver i journalen.** Personalen loggar in och jobbar i journalsystemet som läser och sparar i patientdata. Vi valde det för att journalen är MediNovas viktigaste tillgång (A01), klienten har sagt att obehöriga har sett patientuppgifter (E-008*), och patientdatalagen kräver att personal bara ser det de behöver och att loggarna granskas (4 kap. 2 §).
 
 ### Trust boundaries
+- **Internet → MediNova:** patienten kommer utifrån, så allt som skickas in, till exempel patient-ID, måste kontrolleras.
+- **MediNova ↔ extern inloggningstjänst:** MediNova litar på att någon annan har kollat vem patienten är (U-009).
+- **IT-leverantör → MediNova:** leverantören sköter driften och kan ha adminbehörighet. Vi vet inte vem som kontrollerar deras konton, inställningar och loggar (U-001, U-004, A-003).
+- **Mellan olika roller i vården:** här ändras förtroendet fast det inte finns någon nätverksgräns. Personal ska bara se det de behöver (A-009*).
 
 ### Externa beroenden
+- **IT-leverantören:** sköter hela miljön, så både DF-1 och DF-2 är beroende av den (E-001, U-005).
+- **Molntjänsten för journalerna:** MediNova card säger att journalerna ligger i molnet. Vilken leverantör vet vi inte (U-002).
+- **Inloggning för patienter:** fungerar den inte kan patienter inte se sina provsvar (U-009).
+- **Inloggning för personal:** utan den kommer personalen inte åt journalen (A-001).
+- **Diagnostikutrustningen:** det är där provsvaren kommer ifrån. Hur de kommer in i journalen är inte bekräftat (A-008).
+- Microsoft 365, 1177, Försäkringskassan, betalningar och AI-verktyg lägger vi in i nästa version av diagrammet (E-005, E-006, U-010).
 
 ### Diagram
-<!-- Länka exporterad PNG från /diagrams här -->
+![MediNova system context](../diagrams/system-context/medinova-system-context.png)
+
+Heldragen linje betyder att vi har modellerat flödet. Vi vet att systemen finns (E-002), men inte hur de faktiskt pratar med varandra. Prickad linje betyder att vi inte ens vet om flödet finns eller hur det går till. En prickad kant runt en zon visar en trust boundary.
 
 ## 3. Hotanalys
 
