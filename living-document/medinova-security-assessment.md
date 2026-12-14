@@ -85,7 +85,7 @@ Vi har valt två flöden som är viktiga för MediNova: DF-1, där en patient l�
 | Patientdata (journaler + provsvar) | Datalager, känslig | A-002. Enligt MediNova card ligger journalerna i molnet, men vilken leverantör och var är okänt (U-002) |
 | Inloggning patient | Extern tjänst | U-009 |
 | Inloggning personal | Process / komponent | A-001 |
-| Diagnostikutrustning | Process / komponent | Se kapitel 1 |
+| Diagnostikutrustning | Process / komponent | E-007. Hur provsvaren kommer in i journalen är inte bekräftat (A-008) |
 
 ### Dataflöden
 - **DF-1: Patienten läser sitt provsvar.** Patienten går in i portalen, loggar in (autentisering) och portalen hämtar svaret från journalsystemet. Journalsystemet ska kolla att patienten bara får se sitt eget svar (auktorisering). Vi valde flödet för att provsvar är känslig data (A04) och flödet går från internet hela vägen in till journalen.
