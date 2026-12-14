@@ -99,7 +99,7 @@ flowchart LR
 | Journaldatabas | Datalager | A-002, placering okänd U-002 |
 | Identitetstjänst för patienter | Extern tjänst | U-009 |
 | Identitetsplattform för personal | Process / komponent | A-001 |
-| Diagnostikutrustning | Process / komponent | Living Document, beroenden ("uppkopplad diagnostikutrustning") |
+| Diagnostikutrustning | Process / komponent | E-007 |
 
 ## Dataflöden
 
@@ -142,7 +142,7 @@ flowchart LR
 | IT-leverantör (drift) | Hela miljön, DF-1 och DF-2 | Portal och journal kan stå still. Leverantören kan också vara en angreppsväg. | E-001, U-001, U-004, U-005 |
 | Identitetstjänst för patienter | DF-1 | Patienter kan inte logga in och se provsvar | U-009 |
 | Identitetsplattform för personal | DF-2 | Personal kommer inte åt journalen | A-001 |
-| Diagnostikutrustning | Provsvarens ursprung | Provsvar saknas eller blir fel | A-008 |
+| Diagnostikutrustning | Provsvarens ursprung | Provsvar saknas eller blir fel | E-007, A-008 |
 | Ej ritat i denna version | Microsoft 365, 1177, Försäkringskassan, betaltjänst, GenAI-verktyg | Ritas i nästa version | E-005, E-006, U-010 |
 
 ## Förslag till nya A/E/U-poster (ägare: Philip beslutar)
