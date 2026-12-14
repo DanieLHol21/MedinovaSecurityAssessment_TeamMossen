@@ -8,7 +8,7 @@ Logg: [Assumptions, Evidence & Unknowns](assumptions-evidence-unknowns.md)
 Ansvarsfördelningen mellan säkerhetsroller vid tre typsituationer (misstänkt inloggning, fråga från tillsynsmyndighet, leverantör utan återställningstester) finns i [Role & Responsibility Matrix](../team/role-matrix.md). MediNovas faktiska rollfördelning är ännu inte känd, se U-003.
 
 ### Verksamhet och tjänster
-MediNova är en svensk specialistvårdgivare med cirka 60 anställda och liten egen säkerhetskapacitet. De gör allt från diagnostik och provtagning till remisser, och finns i fyra regioner (E-008, U-010). Verksamheten växer och hanterar känslig patientinformation. Enligt klienten säger IT-leverantören att systemen är säkra, men vi vet inte vad den bedömningen bygger på (E-004, U-005). Ledningen vill veta om säkerheten räcker i dag (E-004).
+MediNova är en svensk specialistvårdgivare med cirka 60 anställda och liten egen säkerhetskapacitet. De gör allt från diagnostik och provtagning till remisser, och finns i fyra regioner (E-006, U-010). Verksamheten växer och hanterar känslig patientinformation. Enligt klienten säger IT-leverantören att systemen är säkra, men vi vet inte vad den bedömningen bygger på (E-004, U-005). Ledningen vill veta om säkerheten räcker i dag (E-004).
 
 **Kritiska tjänster**
 - Vård och diagnostik
@@ -36,7 +36,7 @@ MediNova är en svensk specialistvårdgivare med cirka 60 anställda och liten e
 - Microsoft 365
 - Betaltjänster
 - Uppkopplad diagnostikutrustning
-- 1177 och Försäkringskassan (E-008)
+- 1177 och Försäkringskassan (E-006)
 - Publika GenAI-verktyg som personalen använt i cirka tre år, utan känd policy eller avtal. Det är ett inofficiellt beroende (E-005, U-008).
 
 ### Ansvar
