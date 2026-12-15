@@ -56,7 +56,8 @@ Teamets gemensamma index. Prioritera poster med hög möjlig påverkan och låg 
 | A-009 | Assumption | Behörigheterna i journalsystemet är bredare än vad personalen behöver. | E-008, patientdatalagen 4 kap. 2 § | DF-2, A-001, A-002, U-003 | Medel | Risk för obehörig åtkomst till patientjournaler och brott mot PDL 4 kap. 2 § (inre sekretess). | Philip | Be om behörighetslista | Open · 2026-12-15 |
 | U-012 | Unknown | Loggas vem som öppnar vilken journal och vilket provsvar, och granskar någon loggarna? | E-008, patientdatalagen 4 kap. 2 § | DF-1, DF-2, A-001 | Hög | Utan spårbarhet och loggkontroll går obehörig åtkomst inte att upptäcka eller utreda enligt PDL. | Philip | Fråga MediNova och IT-leverantören | Open · 2026-12-15 |
 | A-008 | Assumption | Provsvar som patienten ser kommer från MediNovas diagnostikutrustning och lagras tillsammans med patientinformationen. | E-007, A-002 | Dataflödesdiagram patient-provsvar | Låg | Fel källa till provsvar ritas; externa labb eller integrationer missas. | Daniel | Fråga klienten | Open · 2026-12-10 |
-
+| U-013 | Unknown | Hur sker auktorisering och rollseparation (RBAC) i journalsystemet och patientportalen ned till databasnivå? | Modellgenomgång slide 6, E-008 | DF-1, DF-2, A-009, U-011 | Hög | Utan verifierad åtkomstkontroll på datanivå kan obehöriga läsa journaler eller provsvar. | Philip | Fråga MediNova och IT-leverantören | Open · 2026-12-15 |
+| U-014 | Unknown | Hur ser datautbytet och integrationsansvaret ut mot externa system (1177, Försäkringskassan, M365, betaltjänst och diagnostik)? | Modellgenomgång slide 6, E-006, E-007 | U-010, A-008 | Medel | Externa kopplingar saknas i v1 av systemmodellen och kan innebära oupptäckta angreppsytor och dataflöden. | Philip | Kartlägg externa integrationer till v2 | Open · 2026-12-15 |
 
 ## 2. Evidenslogg
 
@@ -100,7 +101,8 @@ Teamets gemensamma index. Prioritera poster med hög möjlig påverkan och låg 
 | U-010 | Hur ser verksamheten, systemkopplingarna och integrationsansvaret ut mellan de fyra regionerna, 1177 och Försäkringskassan? | Avgör gränsdragning, externa beroenden och skyddsbehov i nätverket mellan regionerna. | Medel | MediNova ledning / IT-leverantör | 2026-12-14 | 2026-12-14 | Öppen (E-006) |
 | U-011 | Hur säkerställs att en patient bara kan se sina egna provsvar? | Autentisering ≠ auktorisering; avgör risken för röjande av andras provsvar. | Hög | MediNova / IT-leverantör | 2026-12-14 | Öppen |
 | U-012 | Loggas vem som öppnar vilken journal och vilket provsvar, och granskar någon loggarna? | Utan åtkomstloggar och logguppföljning kan obehörig läsning inte spåras eller utredas enligt PDL 4 kap. 2 §. | Hög | MediNova / IT-leverantör | 2026-12-19 | Öppen (E-008) |
-
+| U-013 | Hur sker auktorisering och rollseparation (RBAC) i journalsystemet och patientportalen ned till databasnivå? | Utan verifierad åtkomstkontroll på datanivå kan obehöriga läsa journaler eller provsvar. | Hög | MediNova / IT-leverantör | 2026-12-19 | Öppen (E-008, A-009) |
+| U-014 | Hur ser datautbytet och integrationsansvaret ut mot externa system (1177, Försäkringskassan, M365, betaltjänst och diagnostik)? | Externa kopplingar saknas i v1 av systemmodellen och kan innebära oupptäckta angreppsytor och dataflöden. | Medel | MediNova / IT-leverantör | 2026-12-19 | Öppen (U-010) |
 
 ## 5. Veckovis review
 - [ ] Vilka nya evidensposter har tillkommit och vilka tidigare slutsatser påverkas?
