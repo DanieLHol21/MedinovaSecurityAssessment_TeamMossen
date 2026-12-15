@@ -73,7 +73,7 @@ Därför kan vi inte rita gränsen mot IT-leverantören säkert i diagrammet än
 
 ## 2. Systemöversikt
 
-Vi har valt två flöden som är viktiga för MediNova: DF-1, där en patient läser sitt provsvar, och DF-2, där vårdpersonal läser och skriver i journalen. Hela modellen med tabeller och redigerbar källa finns i [System Context](../diagrams/system-context/system-context-medinova.md). ID:n med * är nya och läggs in i A/E/U-loggen av Philip. Stjärnan tas bort när de finns där.
+Vi har valt två flöden som är viktiga för MediNova: DF-1, där en patient läser sitt provsvar, och DF-2, där vårdpersonal läser och skriver i journalen. Hela modellen med tabeller och redigerbar källa finns i [System Context](../diagrams/system-context/system-context-medinova.md).
 
 ### Systemkomponenter
 | Komponent | Typ | Status |
@@ -89,13 +89,13 @@ Vi har valt två flöden som är viktiga för MediNova: DF-1, där en patient l�
 
 ### Dataflöden
 - **DF-1: Patienten läser sitt provsvar.** Patienten går in i portalen, loggar in (autentisering) och portalen hämtar svaret från journalsystemet. Journalsystemet ska kolla att patienten bara får se sitt eget svar (auktorisering). Vi valde flödet för att provsvar är känslig data (A04) och flödet går från internet hela vägen in till journalen.
-- **DF-2: Vårdpersonal läser och skriver i journalen.** Personalen loggar in och jobbar i journalsystemet som läser och sparar i patientdata. Vi valde det för att journalen är MediNovas viktigaste tillgång (A01), klienten har sagt att obehöriga har sett patientuppgifter (E-008*), och patientdatalagen kräver att personal bara ser det de behöver och att loggarna granskas (4 kap. 2 §).
+- **DF-2: Vårdpersonal läser och skriver i journalen.** Personalen loggar in och jobbar i journalsystemet som läser och sparar i patientdata. Vi valde det för att journalen är MediNovas viktigaste tillgång (A01), klienten har sagt att obehöriga har sett patientuppgifter (E-008), och patientdatalagen kräver att personal bara ser det de behöver och att loggarna granskas (4 kap. 2 §).
 
 ### Trust boundaries
 - **Internet → MediNova:** patienten kommer utifrån, så allt som skickas in, till exempel patient-ID, måste kontrolleras.
 - **MediNova ↔ extern inloggningstjänst:** MediNova litar på att någon annan har kollat vem patienten är (U-009).
 - **IT-leverantör → MediNova:** leverantören sköter driften och kan ha adminbehörighet. Vi vet inte vem som kontrollerar deras konton, inställningar och loggar (U-001, U-004, A-003).
-- **Mellan olika roller i vården:** här ändras förtroendet fast det inte finns någon nätverksgräns. Personal ska bara se det de behöver (A-009*).
+- **Mellan olika roller i vården:** här ändras förtroendet fast det inte finns någon nätverksgräns. Personal ska bara se det de behöver (A-009).
 
 ### Externa beroenden
 - **IT-leverantören:** sköter hela miljön, så både DF-1 och DF-2 är beroende av den (E-001, U-005).
