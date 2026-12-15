@@ -1,7 +1,7 @@
 # MediNova – System Context och dataflöden
 
 Arbetskopia, uppdateras löpande · utgår från v1 2026-12-10 (originalet: `system-context-medinova-v1-original.md`) · Underlag: Living Document, A/E/U-logg (main), Kursguide avsnitt 2, klientbriefing 7/12 och 9/12.
-Modellen är vår egen tolkning och inget arkitekturfacit. Det som inte är bekräftat är märkt A (assumption) eller U (unknown). ID:n med * är förslag som ännu inte finns i loggen, se sista avsnittet.
+Modellen är vår egen tolkning och inget arkitekturfacit. Det som inte är bekräftat är märkt A (assumption) eller U (unknown). Nya ID:n från klientbriefingen 9/12 finns i loggen sedan 15/12, se sista avsnittet.
 
 ## Kritiska services och valda dataflöden
 
@@ -79,7 +79,7 @@ flowchart LR
 | Heldragen pil | Flöde vi har stöd för. Dubbelpil = begäran dit, svar tillbaka |
 | Streckad pil | Flöde som bygger på antagande eller är okänt |
 | Streckad ram | Trust boundary: EXTERNAL (grå), extern tjänst (grön), INTERNAL (lila), SUPPLIER (orange) |
-| (A) / (U) | Antagande / okänt. ID:n finns i tabellerna nedan. * = förslag, finns inte i loggen än |
+| (A) / (U) | Antagande / okänt. ID:n finns i tabellerna nedan |
 
 **Varför vissa linjer och kanter är prickade**
 
@@ -124,7 +124,7 @@ flowchart LR
 | ④ | Journalsystem ↔ Patientdata | Journaluppgifter (känsligt) | Inom Internal, placering okänd | U-002 |
 
 - Behörigheten ska begränsas till det personalen behöver, och vårdgivaren ska kontrollera åtkomsten genom logggranskning (patientdatalagen 4 kap. 2 §).
-- Klienten har berättat att patientuppgifter setts av personer som inte borde ha tillgång (E-008*). Vi vet inte om behörigheterna är för breda (A-009*) eller om loggarna granskas (U-012*).
+- Klienten har berättat att patientuppgifter setts av personer som inte borde ha tillgång (E-008). Vi vet inte om behörigheterna är för breda (A-009) eller om loggarna granskas (U-012).
 
 ## Trust boundaries
 
@@ -133,7 +133,7 @@ flowchart LR
 | External → Internal | Patienten kommer in från internet och egen enhet. | Allt patienten skickar, till exempel patient-ID, måste kontrolleras. |
 | Internal ↔ extern identitetstjänst | Identiteten bekräftas av en part utanför MediNova. | MediNova litar på tokenet. Vilken tjänst det är vet vi inte (U-009). |
 | Supplier → Internal | IT-leverantören driftar miljön och kan ha privilegierad åtkomst (E-001). | Vem kontrollerar identitet, konfiguration och loggar? Okänt (U-001, U-004, A-003). |
-| Inom Internal (kliniska roller) | Olika roller ska se olika patientdata. | Trust ändras utan fysisk nätverksgräns: behörighet efter behov (A-009*). |
+| Inom Internal (kliniska roller) | Olika roller ska se olika patientdata. | Trust ändras utan fysisk nätverksgräns: behörighet efter behov (A-009). |
 
 ## Externa beroenden
 
@@ -145,9 +145,9 @@ flowchart LR
 | Diagnostikutrustning | Provsvarens ursprung | Provsvar saknas eller blir fel | E-007, A-008 |
 | Ej ritat i denna version | Microsoft 365, 1177, Försäkringskassan, betaltjänst, GenAI-verktyg | Ritas i nästa version | E-005, E-006, U-010 |
 
-## Förslag till nya A/E/U-poster (ägare: Philip beslutar)
+## Nya A/E/U-poster från klientbriefingen 9/12 (ägare: Philip)
 
-ID:n är stämda av mot A/E/U-loggen. U-009, U-011 och A-008 finns redan i loggen och används som de är. E-008, A-009 och U-012 är nya och märkta med * tills de är inlagda.
+ID:n är stämda av mot A/E/U-loggen. U-009, U-011 och A-008 finns redan i loggen och används som de är. E-008, A-009 och U-012 är inlagda i loggen sedan 15/12 (PR #37).
 
 | ID | Typ | Påstående / fråga | Källa eller grund | Koppling | Nästa steg |
 |---|---|---|---|---|---|
