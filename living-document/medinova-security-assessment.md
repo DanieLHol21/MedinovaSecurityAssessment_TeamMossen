@@ -112,6 +112,31 @@ Heldragen linje betyder att vi har modellerat flödet. Vi vet att systemen finns
 
 ## 3. Hotanalys
 
+### Scope för STRIDE-analysen (beslutat 2026-12-14)
+
+**Valt scope:** Patientens väg till sina provsvar, som är uppdelad i två flöden:
+- **Flöde 1 – Patientinloggning:** Patient > patientportal > inloggning > bekräftad identitet > patientportal.
+- **Flöde 2 – Visa provsvar:** Inloggad patient > patientportal > journalsystem (patienID) > patientdata > provsvar visas.
+
+**Komponenter och trust boundaries som ingår**
+- Patient (extern aktör),patientportal, inloggningstjänst, journalsystem och patientdata.
+- Internet → MediNova, MediNova ↔ inloggningstjänst (U-009).
+
+**Varför vi valde just detta scope**
+- Flödet passerar flera trust boundaries och börjar på internet. Därför kan MediNova inte lita på all information som skickas in
+- Provsvar innehåller känsliga patientuppgifter (A-004) och journalerna är en av verksamhetens viktigaste tillgångar (A-001)
+- Kunden har berättat att obehöriga redan har kunnat se patientuppgifter (E-008). Därför är det extra viktigt att kontrollera att rätt patient får tillgång till sina provsvar.
+
+**Utanför scope just nu**
+- DF-2 (vårdpersonal i journalen) analyseras i nästa omgång om tid finns.
+- IT-leverantörens adminåtkomst, Microsoft 365, 1177, Försäkringskassan och GenAI-verktyg ritas och analyseras i senare version (E-005, E-006, U-004, U-010).
+
+**Unknowns som kan påverka scopet**
+- U-009: om inloggningen sker externt tillkommer en extern part och en trust boundary.
+- U-011: hur patient-ID binds till den inloggade identiteten.
+- U-002: var patientdata faktiskt lagras (molnet enligt MediNova card, leverantör okänd).
+- U-012: om åtkomst loggas och granskas.
+
 ## 4. Riskregister
 
 Riskregistret förs i Excel: [risk-register-v1.xlsx](../risk/risk-register-v1.xlsx)
