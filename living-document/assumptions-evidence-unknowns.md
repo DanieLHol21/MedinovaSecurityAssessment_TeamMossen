@@ -52,6 +52,9 @@ Teamets gemensamma index. Prioritera poster med hög möjlig påverkan och låg 
 | U-009 | Unknown | Hur identifieras patienten i portalen, och sker inloggningen internt eller via extern tjänst? | Dataflödesdiagram patient-provsvar | A-006, A02 | – | Vi vet inte var identiteten kontrolleras eller vilken trust boundary som passeras. | Daniel | Fråga klienten | Open · 2026-12-10 |
 | U-011 | Unknown | Hur säkerställs att en patient bara kan se sina egna provsvar? | Dataflödesdiagram patient-provsvar | A01, A-006 | – | Risk att patienter ser andras uppgifter (röjande). | Daniel | Fråga klienten | Open · 2026-12-10 |
 | E-007 | Evidence | MediNova har uppkopplad diagnostikutrustning. | Kursguide avsnitt 2; Boiler Room 7/12 bild 9 (MediNova i korthet) | A-008 | Hög | – | Daniel | Kartlägg hur utrustningen är uppkopplad | Verified · 2026-12-10 |
+| E-008 | Evidence | Klienten säger att patientuppgifter ibland har setts av personer som inte borde ha tillgång, och att patienter märkt det via portalen. | Client statement, klientbriefing 9/12 | DF-1, DF-2, A-001, A-009, U-012 | Hög | - | Philip | Fråga hur det upptäcktes | Open · 2026-12-15 |
+| A-009 | Assumption | Behörigheterna i journalsystemet är bredare än vad personalen behöver. | E-008, patientdatalagen 4 kap. 2 § | DF-2, A-001, A-002, U-003 | Medel | Risk för obehörig åtkomst till patientjournaler och brott mot PDL 4 kap. 2 § (inre sekretess). | Philip | Be om behörighetslista | Open · 2026-12-15 |
+| U-012 | Unknown | Loggas vem som öppnar vilken journal och vilket provsvar, och granskar någon loggarna? | E-008, patientdatalagen 4 kap. 2 § | DF-1, DF-2, A-001 | Hög | Utan spårbarhet och loggkontroll går obehörig åtkomst inte att upptäcka eller utreda enligt PDL. | Philip | Fråga MediNova och IT-leverantören | Open · 2026-12-15 |
 | A-008 | Assumption | Provsvar som patienten ser kommer från MediNovas diagnostikutrustning och lagras tillsammans med patientinformationen. | E-007, A-002 | Dataflödesdiagram patient-provsvar | Låg | Fel källa till provsvar ritas; externa labb eller integrationer missas. | Daniel | Fråga klienten | Open · 2026-12-10 |
 
 
@@ -66,7 +69,7 @@ Teamets gemensamma index. Prioritera poster med hög möjlig påverkan och låg 
 | E-005 | Personalen har använt publika GenAI-verktyg i cirka tre år utan känd policy eller avtal med leverantörerna. | Client demo + lärarens chatt, Workshop 2 9/12 | Philip · 2026-12-09 | Medel | A-005, U-007, U-008 | Ljudet under demon var otydligt, så uppgiften bygger delvis på lärarens sammanfattning. Utgör ett okontrollerat externt beroende. |
 | E-006 | MediNova bedriver verksamhet i fyra regioner och har kopplingar mot 1177 och Försäkringskassan. | Client briefing, Workshop 2 9/12 | Philip · 2026-12-09 | Hög | U-010 | Exakt uppdelning av kliniker, system och ansvarsgränser mellan regionerna framgår inte ännu. |
 | E-007 | MediNova har uppkopplad diagnostikutrustning. | Kursguide avsnitt 2; Boiler Room 7/12 bild 9 | Daniel · 2026-12-10 | Hög | A-008 | Hur den är uppkopplad och vart datan går framgår inte. |
-
+| E-008 | Klienten säger att patientuppgifter ibland har setts av personer som inte borde ha tillgång, och att patienter märkt det via portalen. | Client statement, klientbriefing 9/12 | Philip · 2026-12-15 | Hög | DF-1, DF-2, A-001, A-009, U-012 | Fråga hur det upptäcktes. |
 
 
 ## 3. Antagandelogg
@@ -80,7 +83,7 @@ Teamets gemensamma index. Prioritera poster med hög möjlig påverkan och låg 
 | A-006 | Patienten loggar in i patientportalen för att se provsvar, via inloggning → identitetskontroll → hämtning från lagring. | E-002, vanligt mönster för patientportaler | Låg | Fel flöde ritas och fel hot analyseras. | Klientfråga (U-009, U-011). | Daniel · Open |
 | A-007 | IT-leverantören driftar patientportalen. | E-001 | Låg | Trust boundary dras fel. | Klientfråga (U-001, U-004). | Daniel · Open |
 | A-008 | Provsvar som patienten ser kommer från MediNovas diagnostikutrustning och lagras tillsammans med patientinformationen. | E-007, A-002 | Låg | Externa labb eller integrationer missas. | Klientfråga. | Daniel · Open |
-
+| A-009 | Behörigheterna i journalsystemet är bredare än vad personalen behöver. | E-008, patientdatalagen 4 kap. 2 § | Medel | Risk för obehörig åtkomst och brott mot PDL 4 kap. 2 § om behörigheter inte begränsas till vad som krävs för arbetet. | Begränsade rollbaserade behörigheter (RBAC) och dokumenterad behörighetsstyrning hos MediNova/IT-leverantören. | Philip · 2026-12-15 |
 
 ## 4. Unknowns-logg
 | Unknown ID | Fråga / informationslucka | Varför svaret behövs | Prioritet | Informationsägare / källa | Deadline | Utfall / relaterad evidens |
@@ -96,7 +99,7 @@ Teamets gemensamma index. Prioritera poster med hög möjlig påverkan och låg 
 | U-009 | Hur identifieras patienten i portalen, och sker inloggningen internt eller via extern tjänst? | Avgör var identiteten kontrolleras och vilken trust boundary som passeras. | Hög | MediNova / IT-leverantör | 2026-12-14 | Öppen | 
 | U-010 | Hur ser verksamheten, systemkopplingarna och integrationsansvaret ut mellan de fyra regionerna, 1177 och Försäkringskassan? | Avgör gränsdragning, externa beroenden och skyddsbehov i nätverket mellan regionerna. | Medel | MediNova ledning / IT-leverantör | 2026-12-14 | 2026-12-14 | Öppen (E-006) |
 | U-011 | Hur säkerställs att en patient bara kan se sina egna provsvar? | Autentisering ≠ auktorisering; avgör risken för röjande av andras provsvar. | Hög | MediNova / IT-leverantör | 2026-12-14 | Öppen |
-
+| U-012 | Loggas vem som öppnar vilken journal och vilket provsvar, och granskar någon loggarna? | Utan åtkomstloggar och logguppföljning kan obehörig läsning inte spåras eller utredas enligt PDL 4 kap. 2 §. | Hög | MediNova / IT-leverantör | 2026-12-19 | Öppen (E-008) |
 
 
 ## 5. Veckovis review
