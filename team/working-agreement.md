@@ -1,8 +1,8 @@
 # Working agreement
 
 ## 0. Roller och sprint goal
-- **Product Owner:** [namn]
-- **Scrum Master:** [namn]
+- **Product Owner:** Emma
+- **Scrum Master:** Philip
 - Alla i gruppen jobbar med uppgifterna. Rollerna byter vi varje sprint så att alla får testa.
 - **Sprint goal till måndag 14/12:** systemmodellen med två dataflöden och trust boundaries är granskad, kapitel 2 i Living Document är ifyllt, A/E/U-loggen är uppdaterad och vårt working agreement är klart.
 

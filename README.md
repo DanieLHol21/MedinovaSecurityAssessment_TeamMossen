@@ -11,6 +11,7 @@ Gruppens gemensamma säkerhetsbedömning av MediNova. Allt arbete ska vara spår
 - compliance/ – applicability matrix för regelverk
 - team/ – working agreement och export av task board
 - ai/ – AI-use log
+- Task board: [MediNova – Team Mössen i GitHub Projects](PROJECT-LINK) · exporter i `team/task-board-export/`
 
 ## Arbetsregler i repot
 - Kör `git pull` innan du börjar arbeta.
