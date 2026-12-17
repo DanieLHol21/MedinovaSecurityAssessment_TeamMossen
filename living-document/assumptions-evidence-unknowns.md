@@ -89,7 +89,7 @@ Teamets gemensamma index. Prioritera poster med hög möjlig påverkan och låg 
 | A-007 | IT-leverantören driftar patientportalen. | E-001 | Låg | Trust boundary dras fel. | Klientfråga (U-001, U-004). | Daniel · Open |
 | A-008 | Provsvar som patienten ser kommer från MediNovas diagnostikutrustning och lagras tillsammans med patientinformationen. | E-007, A-002 | Låg | Externa labb eller integrationer missas. | Klientfråga. | Daniel · Open |
 | A-009 | Behörigheterna i journalsystemet är bredare än vad personalen behöver. | E-008, patientdatalagen 4 kap. 2 § | Medel | Risk för obehörig åtkomst och brott mot PDL 4 kap. 2 § om behörigheter inte begränsas till vad som krävs för arbetet. | Begränsade rollbaserade behörigheter (RBAC) och dokumenterad behörighetsstyrning hos MediNova/IT-leverantören. | Philip · 2026-12-15 |
-| A-010 | Assumption | Patientinloggningen kräver bara användarnamn och lösenord. | Lärarens exempelflöde (Data flows.pdf), U-009 | TH-001, DF-1 ② | Låg | Fel control föreslås om inloggningen redan har stark autentisering. | Alla | Fråga klienten hur patienter loggar in (U-009) | Open · 2026-12-16 |
+| A-010 | Patientinloggningen kräver bara användarnamn och lösenord. | Lärarens exempelflöde (Data flows.pdf), U-009 | Låg | Fel control föreslås om inloggningen redan har stark autentisering. | Klientfråga (U-009). | Daniel · Open |
 
 ## 4. Unknowns-logg
 | Unknown ID | Fråga / informationslucka | Varför svaret behövs | Prioritet | Informationsägare / källa | Deadline | Utfall / relaterad evidens |
@@ -108,8 +108,8 @@ Teamets gemensamma index. Prioritera poster med hög möjlig påverkan och låg 
 | U-012 | Loggas vem som öppnar vilken journal och vilket provsvar, och granskar någon loggarna? | Utan åtkomstloggar och logguppföljning kan obehörig läsning inte spåras eller utredas enligt PDL 4 kap. 2 §. | Hög | MediNova / IT-leverantör | 2026-12-19 | Öppen (E-008) |
 | U-013 | Hur sker auktorisering och rollseparation (RBAC) i journalsystemet och patientportalen ned till databasnivå? | Utan verifierad åtkomstkontroll på datanivå kan obehöriga läsa journaler eller provsvar. | Hög | MediNova / IT-leverantör | 2026-12-19 | Öppen (E-008, A-009) |
 | U-014 | Hur ser datautbytet och integrationsansvaret ut mot externa system (1177, Försäkringskassan, M365, betaltjänst och diagnostik)? | Externa kopplingar saknas i v1 av systemmodellen och kan innebära oupptäckta angreppsytor och dataflöden. | Medel | MediNova / IT-leverantör | 2026-12-19 | Öppen (U-010) |
-| U-013 | Unknown | Vilket skydd mot överbelastning och vilka krav på tillgänglighet finns i dag, till exempel i avtalet med IT-leverantören? | TH-003 | U-005, A03 | – | Vi kan inte bedöma sannolikheten för TH-003. | Alla | Fråga klienten och be att få se avtalet | Open · 2026-12-16 |
-| U-014 | Unknown | Finns det en reservrutin så att patienter kan nå MediNova när portalen inte fungerar? | TH-003 | A03, U-006 | – | Vi kan inte bedöma konsekvensen av TH-003. | Alla | Fråga klienten | Open · 2026-12-16 |
+| U-015 | Unknown | Vilket skydd mot överbelastning och vilka krav på tillgänglighet finns i dag, till exempel i avtalet med IT-leverantören? | TH-003 | U-005, A03 | – | Vi kan inte bedöma sannolikheten för TH-003. | Alla | Fråga klienten och be att få se avtalet | Open · 2026-12-16 |
+| U-016 | Unknown | Finns det en reservrutin så att patienter kan nå MediNova när portalen inte fungerar? | TH-003 | A03, U-006 | – | Vi kan inte bedöma konsekvensen av TH-003. | Alla | Fråga klienten | Open · 2026-12-16 |
 
 ## 5. Veckovis review
 - [ ] Vilka nya evidensposter har tillkommit och vilka tidigare slutsatser påverkas?

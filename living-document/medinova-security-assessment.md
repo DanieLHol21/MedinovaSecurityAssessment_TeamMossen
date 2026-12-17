@@ -124,7 +124,7 @@ Heldragen linje betyder att vi har modellerat flödet. Vi vet att systemen finns
 
 **Varför vi valde just detta scope**
 - Flödet passerar flera trust boundaries och börjar på internet. Därför kan MediNova inte lita på all information som skickas in
-- Provsvar innehåller känsliga patientuppgifter (A-004) och journalerna är en av verksamhetens viktigaste tillgångar (A-001)
+- Provsvar innehåller känsliga patientuppgifter (A04) och journalerna är en av verksamhetens viktigaste tillgångar (A01)
 - Kunden har berättat att obehöriga redan har kunnat se patientuppgifter (E-008). Därför är det extra viktigt att kontrollera att rätt patient får tillgång till sina provsvar.
 
 **Utanför scope just nu**
@@ -136,6 +136,18 @@ Heldragen linje betyder att vi har modellerat flödet. Vi vet att systemen finns
 - U-011: hur patient-ID binds till den inloggade identiteten.
 - U-002: var patientdata faktiskt lagras (molnet enligt MediNova card, leverantör okänd).
 - U-012: om åtkomst loggas och granskas.
+
+### Prioriterade threats (STRIDE, 2026-12-16)
+
+Analysen gjordes mot asset diagramen sok ligger i Canvas (E-009)
+
+| ID | STRIDE | Scenario | Komponent |
+|---|---|---|---|
+| TH-001 | 
+| TH-002 | 
+| TH-003 | 
+
+Fullständiga threat records och peer review: [threat-model/threat-records/](../threat-model/threat-records/README.md)
 
 ## 4. Riskregister
 
