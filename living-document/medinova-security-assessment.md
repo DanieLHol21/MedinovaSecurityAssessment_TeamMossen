@@ -155,6 +155,30 @@ Riskregistret förs i Excel: [risk-register-v1.xlsx](../risk/risk-register-v1.xl
 
 ### Sammanfattning av de högst prioriterade riskerna
 
+Vi har bedömt tre risker från threat records TH-001–TH-003 med lärarens Risk Scoring Rubric (Likelihood × Impact, 1–5). Poängen är uppskattningar som bygger på det vi vet i dag. Motiveringen finns i [scoring-rationale](../risk/scoring-rationale/README.md).
+
+| Risk ID | Risk | Likelihood | Impact | Poäng | Prioritet | Åtgärd |
+|---|---|---|---|---|---|---|
+| R-001 | Patienter kan se andras provsvar (TH-002) | 3 | 5 | 15 | High | Kontroll vid varje begäran att patient-ID:t tillhör den inloggade patienten, och loggning |
+| R-002 | Någon loggar in som en patient med stulet lösenord (TH-001) | 3 | 3 | 9 | Moderate | Stark inloggning, till exempel e-legitimation eller tvåstegsverifiering |
+| R-003 | Patientportalen överbelastas (TH-003) | 3 | 3 | 9 | Moderate | Skydd mot överbelastning hos IT-leverantören och en reservrutin |
+
+**Varför R-001 är högst prioriterad**
+- Konsekvensen är allvarligast. Felet kan ge åtkomst till många patienters hälsodata, och MediNova kan behöva anmäla en personuppgiftsincident till IMY.
+- Vi vet inte om kontrollen finns (U-011) eller om felet redan har utnyttjats. Klienten har berättat att obehöriga har sett patientuppgifter (E-008).
+- Om loggar visar att felet har utnyttjats blir risken Critical.
+
+**Varför R-002 går före R-003:** båda har 9, men i R-002 röjs hälsodata, medan R-003 bara stör tillgängligheten.
+
+**Riskägare:** MediNovas IT-ansvarige, tillsammans med IT-leverantören, för alla tre. Vem som faktiskt äger systemen hos MediNova är okänt (U-001, U-003).
+
+**Det som kan ändra bedömningen**
+- Hur patienter loggar in i dag (U-009, A-010)
+- Om journalsystemet kontrollerar behörighet per post (U-011, U-013) och om åtkomst loggas (U-012)
+- Vilket skydd mot överbelastning och vilken reservrutin som finns (U-015, U-016)
+
+Residual risk är preliminär och bedöms om när kontrollerna är införda och testade.
+
 ## 5. Incidentutredning
 
 ## 6. Incidenthantering och containment
